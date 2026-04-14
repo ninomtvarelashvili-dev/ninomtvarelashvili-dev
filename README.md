@@ -22,4 +22,5 @@ Documentation is of most importance: A bug report should cover everything, devel
 📫 Get in Touch
 
 LinkedIn: www.linkedin.com/in/nino-mtvarelashvili
+
 Email: ninomtvarelashvili@gmail.com
